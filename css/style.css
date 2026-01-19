@@ -1,0 +1,271 @@
+/* 
+ * Custom Styles for Harreyya Future Modern Center 
+ * Theme: Baby Blue (Blue primary)
+ * Direction: RTL
+ */
+
+:root {
+  --primary-color: #004aab;
+  /* Deeper blue matching the sign's primary feel */
+  --primary-light: #89CFF0;
+  /* Baby Blue for accents */
+  --primary-dark: #003377;
+  --secondary-color: #f8f9fa;
+  --text-dark: #2c3e50;
+  --text-light: #ffffff;
+  --accent-color: #ffd700;
+  /* Gold-ish accent if needed, common in medical/trust themes */
+}
+
+body {
+  font-family: 'Tajawal', sans-serif;
+  direction: rtl;
+  text-align: right;
+  background-color: var(--secondary-color);
+  color: var(--text-dark);
+}
+
+/* Typography Utilities */
+.fw-extra-bold {
+  font-weight: 800;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Header & Navbar */
+.navbar {
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  padding: 1rem 0;
+}
+
+.navbar-brand img {
+  max-height: 50px;
+  /* Placeholder size */
+}
+
+.nav-link {
+  color: var(--text-dark) !important;
+  font-weight: 500;
+  margin-left: 15px;
+  transition: color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--primary-dark) !important;
+}
+
+.contact-header {
+  font-family: monospace;
+  /* For clearer numbers */
+  font-weight: bold;
+}
+
+.btn-primary-custom {
+  background-color: var(--primary-color);
+  border: none;
+  color: var(--text-light);
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-primary-custom:hover {
+  background-color: var(--primary-dark);
+  color: var(--text-light);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 74, 171, 0.3);
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(135deg, #ffffff 0%, #eef6ff 100%);
+  padding: 100px 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: -10%;
+  right: -5%;
+  width: 400px;
+  height: 400px;
+  background: var(--primary-light);
+  filter: blur(100px);
+  opacity: 0.2;
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-title {
+  color: var(--primary-color);
+  font-weight: 800;
+  margin-bottom: 25px;
+  line-height: 1.2;
+}
+
+.hero-desc {
+  font-size: 1.25rem;
+  color: #444;
+  margin-bottom: 35px;
+  max-width: 600px;
+}
+
+.hero-img-container {
+  position: relative;
+  transition: transform 0.3s ease;
+  z-index: 1;
+}
+
+.hero-img-container:hover {
+  transform: scale(1.02);
+}
+
+.hero-img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  border: 4px solid #fff;
+}
+
+/* Section General */
+.section-padding {
+  padding: 60px 0;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+  color: var(--primary-dark);
+  font-weight: 700;
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: var(--primary-color);
+  margin: 15px auto 0;
+}
+
+/* Services */
+.service-icon {
+  font-size: 3rem;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+/* Professional Sections */
+.stats-box {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.stats-box:hover {
+  transform: translateY(-10px);
+}
+
+.feature-card {
+  border: none;
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.feature-card:hover {
+  box-shadow: 0 15px 40px rgba(0, 74, 171, 0.1);
+  transform: translateY(-5px);
+}
+
+.feature-icon-wrapper {
+  width: 70px;
+  height: 70px;
+  background: #eef6ff;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: var(--primary-color);
+}
+
+.testimonial-card {
+  background: white;
+  padding: 30px;
+  border-radius: 25px;
+  border-right: 5px solid var(--primary-color);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.faq-item {
+  border: none;
+  background: white;
+  border-radius: 15px !important;
+  margin-bottom: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.02);
+  overflow: hidden;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #eef6ff;
+  color: var(--primary-color);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+/* Footer Refined */
+footer {
+  background-color: #1a252f;
+  color: #fff;
+  padding: 60px 0 30px;
+  text-align: right;
+}
+
+footer a {
+  color: #bdc3c7;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: var(--primary-light);
+}
